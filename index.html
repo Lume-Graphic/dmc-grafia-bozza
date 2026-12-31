@@ -90,6 +90,23 @@ section{padding-top:84px}
  .prod{min-height:330px}
  footer{flex-direction:column;align-items:flex-start}
 }
+
+@media(max-width:760px){
+ nav{gap:6px}
+ nav a{font-size:12.5px;padding:11px 2px;white-space:nowrap;letter-spacing:-.2px;border-radius:12px}
+}
+
+/* animazioni iPhone Safari */
+.marquee-in{-webkit-animation:scorri 26s linear infinite;will-change:transform}
+@-webkit-keyframes scorri{to{-webkit-transform:translateX(-50%);transform:translateX(-50%)}}
+section,.card{-webkit-transition:opacity .7s ease,-webkit-transform .7s ease;transition:opacity .7s ease,transform .7s ease}
+.prod img{-webkit-transition:-webkit-transform .8s cubic-bezier(.2,.8,.2,1);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:760px){
+ .comic{-webkit-animation:pop 3s ease-in-out infinite;animation:pop 3s ease-in-out infinite}
+ .prod:active img{-webkit-transform:scale(1.06);transform:scale(1.06)}
+ .passo:active,.prod:active{-webkit-transform:translateY(-6px);transform:translateY(-6px)}
+}
+@-webkit-keyframes pop{0%,100%{-webkit-transform:rotate(.2deg)}50%{-webkit-transform:rotate(1deg) translateY(-6px)}}
 </style></head><body><header><div class="logo"><img src="logo-foot.svg" alt="Logo DMC" style="height:92px;vertical-align:middle"><small style="display:block;font-size:15px;letter-spacing:4px;margin-top:6px">STAMPA PERSONALIZZATA</small></div><nav><a href="#cosa">Cosa stampiamo</a><a href="#come">Come funziona</a><a href="#contatti">Contatti</a></nav><button class="toggle" onclick="document.body.classList.toggle('light')" aria-label="Tema chiaro scuro"></button><div class="copy-top"><img src="logo-lume.png" alt="LUME" style="height:34px;vertical-align:middle"><small>© LUME — Studio Creativo</small></div></header>
 <main><div class="hero"><div><h1>Il tuo logo.<br><em>Su tutto.</em></h1><p class="sub">Magliette, accendini, borracce e gadget personalizzati. Stampato a Origgio, con serigrafia vera e laboratorio vero.</p><div class="cta-row"><a class="btn" href="#contatti">Stampa la mia idea</a><a class="btn ghost" href="#cosa">Cosa stampiamo ↓</a></div><div class="punti"><span>Preventivo chiaro</span><span>Laboratorio vero a Origgio</span><span>Serigrafia, DTF, ricamo, laser, UV</span></div></div><div class="comic"><img src="fumetto-cornice.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none;z-index:0"><div style="position:relative;z-index:1;padding:18% 16% 16%"><div class="bubble">“Vorrei essere un eroe… ma la mia maglietta è vuota!”</div><div class="mascot"><img src="charlie-brown.png" alt="Charlie Brown" style="width:220px;max-width:80%"></div><div class="bubble">DMC ci stampa sopra il tuo logo. ZAC!</div></div></div></div>
 <div class="marquee" aria-hidden="true"><div class="marquee-in">MAGLIETTE ✦ ACCENDINI ✦ BORRACCE ✦ GADGET ✦ SHOPPER ✦ TAZZE ✦ PENNE ✦ MAGLIETTE ✦ ACCENDINI ✦ BORRACCE ✦ GADGET ✦ SHOPPER ✦ TAZZE ✦ PENNE ✦&nbsp;</div></div><section id="cosa"><p class="eyebrow">Cosa stampiamo</p><h2>Il tuo logo,<br><em>su qualsiasi cosa.</em></h2><p class="lead">Dalla maglietta della squadra all'accendino che gira in tasca a tutti: se si può stampare, lo stampiamo noi.</p><div class="prodotti">
@@ -103,4 +120,4 @@ section{padding-top:84px}
 <div class="passo card"><div class="num">02</div><h3>Scegliamo la tecnica</h3><p>Quella giusta per il tuo prodotto e per il tuo budget, senza farti impazzire.</p></div>
 <div class="passo card"><div class="num">03</div><h3>Stampiamo</h3><p>Preventivo chiaro prima di iniziare, senza impegno. Poi si stampa.</p></div>
 </div><div class="tecniche"><span>Serigrafia</span><span>DTF</span><span>Ricamo</span><span>Tampografia</span><span>Laser</span><span>UV</span></div></section>
-<div class="contatto" id="contatti"><div class="contatto-box"><p class="eyebrow">Parla con il laboratorio</p><h2>Hai un logo?<br><em>Mettiamolo ovunque.</em></h2><p>Via Saronnino 70/9, 21040 Origgio (VA)<br>Lun–Ven 9–12 / 14–18</p><a class="btn" href="https://dmcgrafia.com">Sito attuale</a></div></div></main><footer><span>DMC Grafia di Caputo Domenico · Bozza non ufficiale</span><span class="copy"><img src="logo-lume.png" alt="LUME" style="height:34px"> © LUME — Studio Creativo</span></footer><script>const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("show")));document.querySelectorAll("section,.card").forEach(el=>o.observe(el))</script></body></html>
+<div class="contatto" id="contatti"><div class="contatto-box"><p class="eyebrow">Parla con il laboratorio</p><h2>Hai un logo?<br><em>Mettiamolo ovunque.</em></h2><p>Via Saronnino 70/9, 21040 Origgio (VA)<br>Lun–Ven 9–12 / 14–18</p><a class="btn" href="https://dmcgrafia.com">Sito attuale</a></div></div></main><footer><span>DMC Grafia di Caputo Domenico · Bozza non ufficiale</span><span class="copy"><img src="logo-lume.png" alt="LUME" style="height:34px"> © LUME — Studio Creativo</span></footer><script>(function(){var els=document.querySelectorAll("section,.card");function show(el){el.classList.add("show")}if("IntersectionObserver" in window){var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){show(x.target);o.unobserve(x.target)}})},{threshold:.12,rootMargin:"0px 0px -6% 0px"});els.forEach(function(el){o.observe(el)})}else{els.forEach(show)}setTimeout(function(){els.forEach(function(el){var r=el.getBoundingClientRect();if(r.top<window.innerHeight)show(el)})},900);window.addEventListener("scroll",function(){els.forEach(function(el){var r=el.getBoundingClientRect();if(r.top<window.innerHeight*.92)show(el)})},{passive:true})})()</script></body></html>
